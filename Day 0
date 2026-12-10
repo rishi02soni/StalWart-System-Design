@@ -1,0 +1,196 @@
+# StalWart | System Design
+## Day 00 – Introduction to System Design
+
+**Session Focus:** Fundamentals of System Design, HLD, LLD & Client-Server Architecture
+
+### Topics Covered
+
+1. Introduction to System Design
+2. Why System Design is Important
+3. Where and When System Design is Necessary
+4. Overview of High-Level Design (HLD)
+5. Overview of Low-Level Design (LLD)
+6. Introduction to Client-Server Architecture
+
+---
+
+# Session Revision Notes
+
+## 1. What is System Design?
+
+System Design is the process of defining the architecture, components, interfaces, and interactions of a software system to satisfy specific functional and non-functional requirements.
+
+It helps us understand how different components of an application work together to build a reliable, scalable, maintainable, and efficient system.
+
+**In simple terms:** System Design is about planning how a software application will be structured and how its different components will communicate with each other.
+
+## 2. Why Do We Need System Design?
+
+As applications grow, managing all functionalities within a single structure becomes difficult.
+
+System Design helps us:
+
+- Handle increasing numbers of users and requests.
+- Improve application performance.
+- Build scalable and reliable applications.
+- Maintain code organization and modularity.
+- Manage communication between different services.
+- Reduce system complexity.
+- Ensure better availability and fault tolerance.
+
+**Key Takeaway:** Good system design helps software handle growth without compromising performance, reliability, and maintainability.
+
+## 3. Where is System Design Necessary?
+
+System Design becomes particularly important when developing:
+
+- E-commerce platforms.
+- Social media applications.
+- Banking and payment systems.
+- Video and music streaming platforms.
+- Food delivery applications.
+- Ride-booking applications.
+- Enterprise software and SaaS platforms.
+- Distributed applications serving millions of users.
+
+For example, an application like Instagram needs to manage user authentication, posts, images, feeds, notifications, and interactions. System Design helps define how these components work together.
+
+## 4. High-Level Design (HLD)
+
+**Definition:**
+
+High-Level Design describes the overall architecture of a software system, including its major components, services, databases, and communication between them.
+
+It focuses on the bigger picture of the system.
+
+**HLD primarily answers:**
+- What are the major components?
+- How do different services communicate?
+- Which databases are required?
+- How does data flow through the system?
+- How will the system scale?
+
+**Example:**
+
+For an e-commerce application, HLD may include:
+
+- Client Application
+- API Gateway
+- Authentication Service
+- Product Service
+- Order Service
+- Payment Service
+- Database
+- Cache
+
+## 5. Low-Level Design (LLD)
+
+**Definition:**
+
+Low-Level Design describes the internal implementation of individual components, including classes, objects, methods, interfaces, relationships, and detailed logic.
+
+It focuses on how individual components are implemented.
+
+**LLD primarily answers:**
+- What classes are required?
+- What methods will each class contain?
+- How are objects related?
+- What design patterns should be used?
+- How will individual modules interact internally?
+
+**Example:**
+
+For an e-commerce application, LLD may define:
+
+- User class
+- Product class
+- ShoppingCart class
+- Order class
+- Payment interface
+- Payment processing methods
+
+## 6. HLD vs LLD
+
+| High-Level Design | Low-Level Design |
+|---|---|
+| Focuses on overall architecture | Focuses on internal implementation |
+| Defines major components | Defines classes and methods |
+| Describes service interactions | Describes object interactions |
+| Focuses on scalability and architecture | Focuses on code structure and maintainability |
+| Architecture diagrams | UML and class diagrams |
+
+**Remember:**
+
+HLD = How the overall system is structured.
+
+LLD = How individual components are implemented.
+
+## 7. Client-Server Architecture
+
+**Definition:**
+
+Client-Server Architecture is a distributed computing model in which a client sends requests to a server, and the server processes those requests and returns appropriate responses.
+
+### Main Components
+
+**1. Client**
+
+The client is the application or device that initiates requests.
+
+Examples:
+- Web Browser
+- Mobile Application
+- Desktop Application
+
+**2. Server**
+
+The server receives client requests, processes business logic, interacts with databases when required, and sends responses.
+
+**3. Database**
+
+The database stores and manages application data, which the server can access when needed.
+
+### How Client-Server Architecture Works
+
+1. A user performs an action on the client application.
+2. The client sends an HTTP request to the server.
+3. The server receives and processes the request.
+4. The server communicates with the database if required.
+5. The database returns the requested data.
+6. The server sends an HTTP response to the client.
+7. The client displays the result to the user.
+
+### Example
+
+When a user logs into an application:
+
+- The user enters login credentials.
+- The client sends the credentials to the server over HTTPS.
+- The server validates the credentials.
+- The server returns an appropriate response.
+- The client displays the login result.
+
+### Simple Architecture Flow
+
+Client → Request → Server → Database
+
+Client ← Response ← Server ← Database
+
+---
+
+# Key Takeaways – Day 00
+
+1. System Design defines how software systems are structured and how their components interact.
+2. It is essential for building scalable, reliable, and maintainable applications.
+3. HLD focuses on the overall system architecture.
+4. LLD focuses on the internal design and implementation of components.
+5. Client-Server Architecture establishes communication between clients and servers through requests and responses.
+6. System Design is relevant to applications ranging from small software products to large distributed platforms.
+
+---
+
+**Session:** Day 00 – Introduction to System Design  
+**Initiative:** StalWart  
+**Status:** Completed
+
+*End of Session Notes*
