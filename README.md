@@ -1,7 +1,7 @@
 # System Design | StalWart
 
 **A Centralized Knowledge Repository for System Design**
-<img width="726" height="374" alt="image" src="https://github.com/user-attachments/assets/5f17c7b9-55fa-4e8f-af45-5b9143db3152" />
+<img width="710" height="374" alt="image" src="https://github.com/user-attachments/assets/5f17c7b9-55fa-4e8f-af45-5b9143db3152" />
 
 Welcome to the official System Design repository by **StalWart**.
 
